@@ -11,6 +11,7 @@ type DomainHandler interface {
 	GetById(c echo.Context) error
 	Menu(c echo.Context) error
 	GetUrl(c echo.Context) error
+	Web(c echo.Context) error
 }
 
 type domainHandler struct {

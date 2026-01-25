@@ -13,6 +13,7 @@ type DomainRepository interface {
 	GetUrl(req dto.ProductRequest) (dto.UrlResponse, error)
 	Menu(req *dto.Pagination) (RepositoryResult, int)
 	GetById(req dto.GetByIdRequest) (*dto.ProductResponse, error)
+	Web(req *dto.Pagination) (RepositoryResult, int)
 }
 
 type productRepository struct {

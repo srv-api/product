@@ -1,15 +1,13 @@
 module github.com/srv-api/product
 
-go 1.24.4
-
-toolchain go1.24.12
+go 1.25.1
 
 require (
 	github.com/joho/godotenv v1.5.1
 	github.com/labstack/echo/v4 v4.15.0
-	github.com/srv-api/merchant v0.0.0-20260118100625-2157c2d7a13f
+	github.com/srv-api/merchant v0.0.0-20260125075843-5cd84f6d3be2
 	github.com/srv-api/middlewares v0.0.0-20260118094353-3c21604ff12e
-	github.com/srv-api/util v0.0.0-20260118092709-27b0e77af41d
+	github.com/srv-api/util v0.0.0-20260118105025-cdb334ac3c2f
 	github.com/srv-cashpay/product v0.0.0-20260112123906-477217907f4d
 	gorm.io/driver/postgres v1.6.0
 	gorm.io/gorm v1.25.12

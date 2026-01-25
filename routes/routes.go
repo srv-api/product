@@ -28,6 +28,7 @@ var (
 func New() *echo.Echo {
 	e := echo.New()
 	e.GET("/product/menu", productH.Menu)
+	e.GET("/:merchant_slug", productH.Web)
 
 	product := e.Group("/product", middlewares.AuthorizeJWT(JWT))
 	{

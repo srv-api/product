@@ -13,6 +13,7 @@ type ProductService interface {
 	Menu(context echo.Context, req *dto.Pagination) dto.Response
 	GetById(req dto.GetByIdRequest) (*dto.ProductResponse, error)
 	GetUrl(req dto.ProductRequest) (dto.UrlResponse, error)
+	Web(context echo.Context, req *dto.Pagination) dto.Response
 }
 
 type productService struct {
