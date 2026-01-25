@@ -32,7 +32,7 @@ func New() *echo.Echo {
 
 	product := e.Group("/product", middlewares.AuthorizeJWT(JWT))
 	{
-		product.GET("/detail/:id", productH.GetById)
+		product.GET("/detail/id/:id", productH.GetById)
 		product.GET("/pagination", productH.Get)
 	}
 
