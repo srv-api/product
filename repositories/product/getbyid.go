@@ -15,12 +15,12 @@ func (b *productRepository) GetById(req dto.GetByIdRequest) (*dto.ProductRespons
 	}
 
 	response := &dto.ProductResponse{
-		ID:           tr.ID,
-		Barcode:      tr.Barcode,
-		UserID:       tr.UserID,
-		MerchantID:   tr.MerchantID,
-		MerkID:       tr.MerkID,
-		CategoryID:   tr.CategoryID,
+		ID:         tr.ID,
+		Barcode:    tr.Barcode,
+		UserID:     tr.UserID,
+		MerchantID: tr.MerchantID,
+		// MerkID:       tr.MerkID,
+		// CategoryID:   tr.CategoryID,
 		ProductName:  tr.ProductName,
 		Description:  tr.Description,
 		Stock:        tr.Stock,

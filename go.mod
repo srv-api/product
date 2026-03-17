@@ -8,7 +8,6 @@ require (
 	github.com/srv-api/merchant v0.0.0-20260125075843-5cd84f6d3be2
 	github.com/srv-api/middlewares v0.0.0-20260118094353-3c21604ff12e
 	github.com/srv-api/util v0.0.0-20260118105025-cdb334ac3c2f
-	github.com/srv-cashpay/product v0.0.0-20260112123906-477217907f4d
 	gorm.io/driver/postgres v1.6.0
 	gorm.io/gorm v1.25.12
 )
@@ -29,9 +28,6 @@ require (
 	github.com/olivere/elastic/v7 v7.0.32 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/sirupsen/logrus v1.9.4 // indirect
-	github.com/srv-cashpay/merchant v0.0.0-20250621042253-ebb992958600 // indirect
-	github.com/srv-cashpay/middlewares v0.0.0-20250120090519-4aa5ca3d5cac // indirect
-	github.com/srv-cashpay/util v0.0.0-20250716052955-e2e8af3139a5 // indirect
 	github.com/teris-io/shortid v0.0.0-20220617161101-71ec9f2aa569 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/valyala/fasttemplate v1.2.2 // indirect
